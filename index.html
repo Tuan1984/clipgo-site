@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ClipGo</title>
+    <style>
+      :root {
+        --bg: #f4f7f4;
+        --surface: #ffffff;
+        --text: #142321;
+        --muted: #556663;
+        --accent: #1d4b46;
+        --border: #d9e3df;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        background: linear-gradient(180deg, #edf4ef 0%, var(--bg) 100%);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .wrap {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 32px;
+        box-shadow: 0 16px 40px rgba(20, 35, 33, 0.08);
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(2rem, 4vw, 2.75rem);
+        line-height: 1.1;
+      }
+
+      .tagline {
+        margin: 0 0 24px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+
+      h2 {
+        margin-top: 32px;
+        margin-bottom: 12px;
+        font-size: 1.25rem;
+        color: var(--accent);
+      }
+
+      ul.links {
+        list-style: none;
+        padding: 0;
+        margin: 16px 0 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      ul.links a {
+        display: block;
+        padding: 16px 20px;
+        border-radius: 16px;
+        background: #eff6f2;
+        border: 1px solid var(--border);
+        text-decoration: none;
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      ul.links a:hover {
+        background: #e3efe7;
+      }
+
+      ul.links .desc {
+        display: block;
+        margin-top: 4px;
+        color: var(--muted);
+        font-weight: 400;
+        font-size: 0.95rem;
+      }
+
+      a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <h1>ClipGo</h1>
+        <p class="tagline">
+          Capture, trim, and upload repair-order videos to GoAuto RO Tracker.
+        </p>
+
+        <p>
+          ClipGo is a workplace iOS and Android app for staff at GoAuto-affiliated
+          automotive dealerships. It lets service advisors and technicians record
+          multiple clips per repair order, merge them into a single 720p video,
+          and upload directly to GoAuto from the same app.
+        </p>
+
+        <h2>Resources</h2>
+        <ul class="links">
+          <li>
+            <a href="support.html">
+              Support
+              <span class="desc">FAQs, troubleshooting, and how to contact us.</span>
+            </a>
+          </li>
+          <li>
+            <a href="privacy_policy.html">
+              Privacy Policy
+              <span class="desc">What data ClipGo handles and how it is used.</span>
+            </a>
+          </li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p>
+          Email:
+          <a href="mailto:nguyentuan2410@outlook.com">nguyentuan2410@outlook.com</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
